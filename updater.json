@@ -1,11 +1,11 @@
 {
-  "version": "v1.0.58",
+  "version": "v1.0.59",
   "notes": "Inicialización del actualizador",
   "pub_date": "2026-08-26T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMzh4ZjRsUXFSWURwLzVZejJZMWdySWxYdkRUWVJaMWNleGpmbHhJVVMvbFJQM003a3ZhZkJiR1pqb01jb1FteCttbXFxSzhranZjcUxjMHMzME1QL1AveVRkNTJybmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjczNjc0CWZpbGU6UFJPR1JBTUEgREUgR0VTVEnDk04gQUNBRMOJTUlDQS5fMS4wLjU4X3g2NC1zZXR1cC5leGUKZlB3aXZhb21DMG1VSm1KbGJaQnVTNHBOZUswd0FXSGhjS0kzakwzYU4xcS93MUVpeUFFelFvVSt3bWErZUk4RlBqYjRSM1I3VEdacU8ySGxuSDhKRHc9PQo=",
-      "url": "https://github.com/anahuaccrm-star/anacrm-public/releases/download/v1.0.58/PROGRAMA.DE.GESTION.ACADEMICA._1.0.58_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMzh4ZjRsUXFSWUpmNXhpUGFRUlorY0FKdjhuV1BtZmVTMmZuUFdmNWVIdWtYcnl4NUl1aWFLZDlzSUlYYlVwTGJJYVhUam1EY1ZySlozQUl3M2FPQWZoZFR4T3ByYnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI0MjAwCWZpbGU6UFJPR1JBTUEgREUgR0VTVEnDk04gQUNBRMOJTUlDQS5fMS4wLjU5X3g2NC1zZXR1cC5leGUKMVhFOWJRaXZabUFyaVplbU5nUHRkUVhKNzE4WFFEaE1JTnNYczBnYWhnZUd4cUFub2FYTlo1TmRSUnQ0K1ltbmo0TWVReFh0Y0NsenYyUm8xK3JaQWc9PQo=",
+      "url": "https://github.com/anahuaccrm-star/anacrm-public/releases/download/v1.0.59/PROGRAMA.DE.GESTION.ACADEMICA._1.0.59_x64-setup.exe"
     }
   }
 }
